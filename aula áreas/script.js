@@ -9,7 +9,7 @@ function somar(){
 function subtrair(){
     let num3
     let num1
-    num = parseInt (document.getElementById('3').value)
+    num3 = parseInt (document.getElementById('3').value)
     num1 = parseInt (document.getElementById('4').value)
     document.getElementById('resultado2').innerText = num-num1
     console.log(num-num1)
